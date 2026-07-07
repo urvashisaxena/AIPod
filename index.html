@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The AI Brief — Your Daily AI Trends Podcast</title>
+  <meta name="description" content="A Morning Brew–style daily podcast keeping you updated on AI and its trends." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🎙️</text></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mic">🎙️</span>
+        <div>
+          <h1 class="brand-name">The AI Brief</h1>
+          <p class="brand-tag">Your daily podcast on AI &amp; its trends</p>
+        </div>
+      </div>
+      <nav class="header-nav">
+        <button id="theme-toggle" class="icon-btn" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <p class="hero-kicker">☕ Fresh every morning</p>
+      <h2 class="hero-title">Stay ahead of the machines.<br />In five minutes a day.</h2>
+      <p class="hero-sub">
+        The AI Brief distills the fast-moving world of artificial intelligence —
+        model launches, research breakthroughs, industry moves, and policy shifts —
+        into a crisp daily audio briefing. Hit play, sip your coffee, stay informed.
+      </p>
+      <p class="hero-sources">
+        Sourced verbatim from credible AI publications, official lab blogs, and
+        peer-reviewed journals — every story links to the original. No hallucinations, ever.
+      </p>
+      <div class="hero-actions">
+        <button id="play-latest" class="btn btn-primary">▶ Play latest episode</button>
+        <a href="#episodes" class="btn btn-ghost">Browse episodes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky player -->
+  <div id="player" class="player hidden" aria-live="polite">
+    <div class="container player-inner">
+      <div class="player-meta">
+        <span class="player-eyebrow">Now playing</span>
+        <span id="player-title" class="player-title">—</span>
+      </div>
+      <div class="player-controls">
+        <button id="player-back" class="icon-btn" title="Previous segment">⏮</button>
+        <button id="player-toggle" class="btn btn-primary btn-round" title="Play/Pause">▶</button>
+        <button id="player-fwd" class="icon-btn" title="Next segment">⏭</button>
+        <select id="player-rate" class="rate-select" title="Playback speed">
+          <option value="0.85">0.85×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.15">1.15×</option>
+          <option value="1.3">1.3×</option>
+        </select>
+        <button id="player-stop" class="icon-btn" title="Stop">✕</button>
+      </div>
+      <div class="player-progress"><div id="player-bar" class="player-bar"></div></div>
+    </div>
+  </div>
+
+  <main id="episodes" class="container main">
+    <div class="feed-head">
+      <h3 class="section-title">Latest episodes</h3>
+      <span id="episode-count" class="pill">—</span>
+    </div>
+    <div id="episode-list" class="episode-list">
+      <p class="loading">Loading episodes…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>The AI Brief</strong> runs entirely on your machine — no accounts, no tracking.</p>
+      <p class="footer-hint">Generate a fresh episode from today's AI headlines: <code>node scripts/update.js</code></p>
+    </div>
+  </footer>
+
+  <template id="episode-card-tpl">
+    <article class="episode-card">
+      <div class="episode-top">
+        <div>
+          <p class="episode-date"></p>
+          <h4 class="episode-title"></h4>
+          <p class="episode-summary"></p>
+        </div>
+        <button class="btn btn-primary btn-round episode-play" title="Play episode">▶</button>
+      </div>
+      <div class="episode-tags"></div>
+      <details class="episode-transcript">
+        <summary>Read the briefing 📄</summary>
+        <div class="transcript-body"></div>
+      </details>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
