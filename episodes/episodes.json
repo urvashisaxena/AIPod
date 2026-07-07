@@ -1,0 +1,93 @@
+{
+  "podcast": "The AI Brief",
+  "episodes": [
+    {
+      "id": "ep-2026-07-07",
+      "number": 2,
+      "date": "2026-07-07",
+      "title": "AI Brief — July 7, 2026",
+      "summary": "2 stories from 1 publications. All content quoted verbatim from the original sources.",
+      "tags": [
+        "agent",
+        "training"
+      ],
+      "generated": true,
+      "generatedAt": "2026-07-07T06:01:33.999Z",
+      "sourceFailures": [
+        "MIT Technology Review — AI: HTTP 403",
+        "The Verge — AI: HTTP 403",
+        "Ars Technica — AI: HTTP 403",
+        "VentureBeat — AI: HTTP 403",
+        "Wired — AI: HTTP 403",
+        "Google AI Blog: HTTP 403",
+        "OpenAI News: HTTP 403",
+        "Anthropic News: HTTP 403",
+        "Google DeepMind Blog: HTTP 403",
+        "Berkeley AI Research (BAIR): HTTP 403",
+        "Stanford HAI: HTTP 403",
+        "Journal of Machine Learning Research (JMLR): HTTP 403",
+        "Nature Machine Intelligence: HTTP 403",
+        "Nature — Machine Learning subject feed: HTTP 403"
+      ],
+      "segments": [
+        {
+          "heading": "Today's headlines",
+          "text": "From Microsoft Research Blog: SkillOpt: Agent skills as trainable parameters. AI agents often fail because their instructions, or skills, are manually modified with no guarantee of improvement. Learn how SkillOpt turns skill editing into a training process, making agent behavior more reliable without changing model weights. The post SkillOpt: Agent skil… From Microsoft Research Blog: Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity. AI agents can't remember past conversations. They must constantly reload or retrieve context, which grows less efficient as tasks get longer and more complex. Memora solves this with a scalable memory system separating what’s stored from how it's retrieved. The post Memora: A…",
+          "sources": [
+            {
+              "title": "SkillOpt: Agent skills as trainable parameters",
+              "url": "https://www.microsoft.com/en-us/research/blog/skillopt-agent-skills-as-trainable-parameters/",
+              "source": "Microsoft Research Blog",
+              "date": "2026-06-30T16:50:02.000Z"
+            },
+            {
+              "title": "Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity",
+              "url": "https://www.microsoft.com/en-us/research/blog/memora-a-harmonic-memory-representation-balancing-abstraction-and-specificity/",
+              "source": "Microsoft Research Blog",
+              "date": "2026-06-29T21:14:22.000Z"
+            }
+          ]
+        },
+        {
+          "heading": "Trending terms",
+          "text": "The most frequent AI terms across today's fetched stories: agent, mentioned 3 times; training, mentioned 1 time. These counts are computed mechanically from the fetched headlines and excerpts.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "ep-welcome",
+      "number": 1,
+      "date": "2026-07-07",
+      "title": "Welcome to The AI Brief",
+      "summary": "How this podcast works, where its information comes from, and how to generate your first real episode from today's AI news and peer-reviewed research.",
+      "tags": [
+        "Welcome",
+        "How it works"
+      ],
+      "generated": false,
+      "segments": [
+        {
+          "heading": "What this is",
+          "text": "Welcome to The AI Brief, your personal daily podcast on artificial intelligence and its trends. Each episode is a short audio briefing covering the day's AI headlines, newly published peer-reviewed research, and the terms trending across the AI world — all read aloud right here in your browser.",
+          "sources": []
+        },
+        {
+          "heading": "Where the information comes from",
+          "text": "Every real episode is generated exclusively from credible sources: established AI publications such as MIT Technology Review, The Verge, Ars Technica, Wired, and VentureBeat; official research-lab blogs from Google, OpenAI, Anthropic, DeepMind, Microsoft Research, Berkeley AI Research, and Stanford HAI; and, for research, peer-reviewed venues only — the Journal of Machine Learning Research and Nature Machine Intelligence. Preprint servers are deliberately excluded because they are not peer reviewed.",
+          "sources": []
+        },
+        {
+          "heading": "The no-hallucination guarantee",
+          "text": "Episodes contain only verbatim headlines, excerpts, links, and publication dates fetched directly from those sources, plus mechanical word counts for the trending-terms section. Nothing is paraphrased, summarized by a model, or invented. If a source cannot be reached, its stories are simply absent — never filled in. Every story in a generated episode links back to the original article so you can verify it yourself.",
+          "sources": []
+        },
+        {
+          "heading": "Get your first briefing",
+          "text": "To generate today's episode, open a terminal in this project folder and run: node scripts slash update dot j s. Then refresh this page and hit play. Run it every morning — or schedule it — and your daily AI briefing will be waiting with your coffee.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
